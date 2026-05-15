@@ -1,0 +1,50 @@
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --font-size: 16px;
+  --background: #f8fafc;          /* Crisp light slate */
+  --foreground: #0f172a;          /* Deep slate text */
+  --card: #ffffff;                /* Pure white cards */
+  --card-foreground: #1e293b;     /* Dark slate on cards */
+  --popover: #ffffff;
+  --popover-foreground: #1e293b;
+  --primary: #10b981;             /* EMERALD green */
+  --primary-foreground: #ffffff;
+  --secondary: #3b82f6;           /* Royal blue */
+  --secondary-foreground: #ffffff;
+  --muted: #f1f5f9;               /* Light slate */
+  --muted-foreground: #64748b;
+  --accent: #f59e0b;              /* Warm amber */
+  --accent-foreground: #ffffff;
+  --destructive: #ef4444;         /* Red */
+  --destructive-foreground: #ffffff;
+  --border: #e2e8f0;              /* Light border */
+  --input: rgba(16, 185, 129, 0.1);
+  --input-background: #ffffff;
+  --ring: #059669;                /* Emerald ring */
+  --sidebar: #f8fafc;
+  --sidebar-foreground: #1e293b;
+  --sidebar-primary: #10b981;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f1f5f9;
+  --sidebar-accent-foreground: #475569;
+  --sidebar-border: #e2e8f0;
+  --sidebar-ring: #059669;
+}
+
+.dark {
+  --background: #0f172a;
+  --foreground: #f1f5f9;
+  --card: #1e293b;
+  --primary: #34d399;             /* Light emerald */
+  --secondary: #60a5fa;
+}
+
+/* KEEP ALL @theme inline and @layer base sections EXACTLY as they are */
+@theme inline {
+  /* ... your existing @theme inline code stays the same ... */
+}
+
+@layer base {
+  /* ... your existing @layer base code stays the same ... */
+}
